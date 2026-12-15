@@ -1,0 +1,2 @@
+SyntaxError: expected ':' po def example()
+no bo nie ma :
