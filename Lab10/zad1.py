@@ -40,14 +40,15 @@ def searchPlanet(name, db):
             prawy = srodek - 1
     return -1
 
-db = [
-    {"nazwa": "Mars", "gęstość": 5.427},
-    {"nazwa": "Ziemia", "gęstość": 5.513}
-]
+if __name__ == "__main__":
+    db = [
+        {"nazwa": "Mars", "gęstość": 5.427},
+        {"nazwa": "Ziemia", "gęstość": 5.513}
+    ]
 
-print(addPlanet("Wenus", 5.204, db))
-print(readPlanet("Ziemia", db))
-print(updatePlanet("Wenus", 4.212, db))
-print(searchPlanet("Wenus", db))
-print(searchPlanet("Pluta", db))
-print(deletePlanet(5.500, db))
+    print(addPlanet("Wenus", 5.204, db))
+    print(readPlanet("Ziemia", db))
+    print(updatePlanet("Wenus", 4.212, db))
+    print(searchPlanet("Wenus", db))
+    print(searchPlanet("Pluta", db))
+    print(deletePlanet(5.500, db))
